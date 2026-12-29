@@ -40,3 +40,5 @@ temp/
 .github
 tests/
 scripts/
+mago.toml
+lint-baseline.toml
