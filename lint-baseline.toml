@@ -1,18 +1,6 @@
 variant = "loose"
 
 [[issues]]
-file = "Admin/Templates/Message/inbox.tpl"
-code = "tainted-data-to-sink"
-message = "Tainted data passed to a sink function/construct."
-count = 4
-
-[[issues]]
-file = "Admin/Templates/Notice/all.tpl"
-code = "tainted-data-to-sink"
-message = "Tainted data passed to a sink function/construct."
-count = 4
-
-[[issues]]
 file = "Admin/Templates/addABTroops.tpl"
 code = "tainted-data-to-sink"
 message = "Tainted data passed to a sink function/construct."
@@ -175,18 +163,6 @@ message = "Tainted data passed to a sink function/construct."
 count = 1
 
 [[issues]]
-file = "Admin/Templates/home.tpl"
-code = "tainted-data-to-sink"
-message = "Tainted data passed to a sink function/construct."
-count = 1
-
-[[issues]]
-file = "Admin/Templates/login.tpl"
-code = "tainted-data-to-sink"
-message = "Tainted data passed to a sink function/construct."
-count = 1
-
-[[issues]]
 file = "Admin/Templates/maintenenceResetGold.tpl"
 code = "tainted-data-to-sink"
 message = "Tainted data passed to a sink function/construct."
@@ -217,73 +193,7 @@ message = "Literal passwords or sensitive data should not be stored in code."
 count = 1
 
 [[issues]]
-file = "Admin/Templates/troopUpgrades.tpl"
-code = "tainted-data-to-sink"
-message = "Tainted data passed to a sink function/construct."
-count = 1
-
-[[issues]]
 file = "Admin/Templates/village.tpl"
-code = "tainted-data-to-sink"
-message = "Tainted data passed to a sink function/construct."
-count = 4
-
-[[issues]]
-file = "GameEngine/Admin/database.php"
-code = "no-insecure-comparison"
-message = "Insecure comparison of sensitive data."
-count = 2
-
-[[issues]]
-file = "GameEngine/Database/DatabaseUserQueries.php"
-code = "no-insecure-comparison"
-message = "Insecure comparison of sensitive data."
-count = 1
-
-[[issues]]
-file = "Templates/Alliance/Forum/forum_10.tpl"
-code = "tainted-data-to-sink"
-message = "Tainted data passed to a sink function/construct."
-count = 1
-
-[[issues]]
-file = "Templates/Alliance/Forum/forum_3.tpl"
-code = "tainted-data-to-sink"
-message = "Tainted data passed to a sink function/construct."
-count = 1
-
-[[issues]]
-file = "Templates/Alliance/Forum/forum_4.tpl"
-code = "tainted-data-to-sink"
-message = "Tainted data passed to a sink function/construct."
-count = 1
-
-[[issues]]
-file = "Templates/Alliance/Forum/forum_5.tpl"
-code = "tainted-data-to-sink"
-message = "Tainted data passed to a sink function/construct."
-count = 2
-
-[[issues]]
-file = "Templates/Alliance/Forum/forum_6.tpl"
-code = "tainted-data-to-sink"
-message = "Tainted data passed to a sink function/construct."
-count = 4
-
-[[issues]]
-file = "Templates/Alliance/Forum/forum_7.tpl"
-code = "tainted-data-to-sink"
-message = "Tainted data passed to a sink function/construct."
-count = 2
-
-[[issues]]
-file = "Templates/Alliance/Forum/forum_8.tpl"
-code = "tainted-data-to-sink"
-message = "Tainted data passed to a sink function/construct."
-count = 1
-
-[[issues]]
-file = "Templates/Alliance/Forum/forum_9.tpl"
 code = "tainted-data-to-sink"
 message = "Tainted data passed to a sink function/construct."
 count = 2
@@ -296,36 +206,6 @@ count = 1
 
 [[issues]]
 file = "Templates/Build/44.tpl"
-code = "tainted-data-to-sink"
-message = "Tainted data passed to a sink function/construct."
-count = 1
-
-[[issues]]
-file = "Templates/Ranking/ranksearch.tpl"
-code = "tainted-data-to-sink"
-message = "Tainted data passed to a sink function/construct."
-count = 5
-
-[[issues]]
-file = "Templates/activate/activate.tpl"
-code = "tainted-data-to-sink"
-message = "Tainted data passed to a sink function/construct."
-count = 2
-
-[[issues]]
-file = "Templates/activate/delete.tpl"
-code = "tainted-data-to-sink"
-message = "Tainted data passed to a sink function/construct."
-count = 1
-
-[[issues]]
-file = "Templates/goldClub/farmlist_addraid.tpl"
-code = "tainted-data-to-sink"
-message = "Tainted data passed to a sink function/construct."
-count = 2
-
-[[issues]]
-file = "crop_finder.php"
 code = "tainted-data-to-sink"
 message = "Tainted data passed to a sink function/construct."
 count = 1
